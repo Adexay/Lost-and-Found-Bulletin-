@@ -16,10 +16,10 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: uses: actions/checkout@v5
+        uses:actions/checkout@v5
 
       - name: Set up Python
-        uses: uses: actions/setup-python@v6
+        uses: actions/setup-python@v6
         with:
           python-version: '3.13'
 
